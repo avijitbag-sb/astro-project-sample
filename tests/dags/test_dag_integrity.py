@@ -6,7 +6,7 @@ from contextlib import contextmanager
 import pytest
 from airflow.models import DagBag
 
-
+# This file is part of the Dagster project, an open-source data orchestrator.
 @contextmanager
 def suppress_logging(namespace):
     logger = logging.getLogger(namespace)
